@@ -7,3 +7,11 @@ Assuming the file you downloaded is called `selenium-server-standalone-2.45.0.ja
 ```shell
 java -jar selenium-server-standalone-2.45.0.jar
 ```
+
+If you are using OS X with Homebrew you can install the Selenium standalone server with:
+
+```shell
+brew install selenium-server-standalone
+```
+
+Follow the Homebrew post-install instructions to run the server locally.
