@@ -15,3 +15,24 @@ brew install selenium-server-standalone
 ```
 
 Follow the Homebrew post-install instructions to run the server locally.
+
+## Starting a Phantomjs webdriver server
+
+Once you have installed phantomjs, run the following command.
+
+```shell
+phantomjs --wd
+```
+Now you can open a new console window and run your tests.
+
+## Starting a ChromeDriver server
+
+If you are using OS X with Homebrew you can install [ChromeDriver][chromedriver] with:
+
+```shell
+brew install chromedriver
+```
+
+Follow the Homebrew post-install instructions to run ChromeDriver locally.
+
+[chromedriver]:https://sites.google.com/a/chromium.org/chromedriver/
