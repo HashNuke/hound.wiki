@@ -8,7 +8,7 @@ Assuming the file you downloaded is called `selenium-server-standalone-2.45.0.ja
 java -jar selenium-server-standalone-2.45.0.jar
 ```
 
-If you are using OS X with Homebrew you can install the Selenium standalone server with:
+If you are using macOS with Homebrew you can install the Selenium standalone server with:
 
 ```shell
 brew install selenium-server-standalone
@@ -16,7 +16,13 @@ brew install selenium-server-standalone
 
 Follow the Homebrew post-install instructions to run the server locally.
 
-## Starting a Phantomjs webdriver server
+## Starting a PhantomJS webdriver server
+
+If you are using macOS with Homebrew you can install PhantomJS with:
+
+```shell
+brew install phantomjs
+```
 
 Once you have installed phantomjs, run the following command.
 
@@ -27,7 +33,7 @@ Now you can open a new console window and run your tests.
 
 ## Starting a ChromeDriver server
 
-If you are using OS X with Homebrew you can install [ChromeDriver][chromedriver] with:
+If you are using macOS with Homebrew you can install [ChromeDriver][chromedriver] with:
 
 ```shell
 brew install chromedriver
