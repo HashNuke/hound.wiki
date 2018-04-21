@@ -36,7 +36,7 @@ Now you can open a new console window and run your tests.
 If you are using macOS with Homebrew you can install [ChromeDriver][chromedriver] with:
 
 ```shell
-brew install chromedriver
+brew cask install chromedriver
 ```
 
 Follow the Homebrew post-install instructions to run ChromeDriver locally.
