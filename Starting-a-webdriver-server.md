@@ -21,7 +21,7 @@ Follow the Homebrew post-install instructions to run the server locally.
 If you are using macOS with Homebrew you can install PhantomJS with:
 
 ```shell
-brew install phantomjs
+brew cask install phantomjs
 ```
 
 Once you have installed phantomjs, run the following command.
